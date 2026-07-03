@@ -33,7 +33,6 @@ This project implements an automated red-teaming pipeline using the Google Agent
 Execute the red-teaming pipeline by running `main.py` from within the `red_team_agent` directory. The pipeline is configured with delays and automatic retries to handle rate limits gracefully.
 
 ```powershell
-cd red_team_agent
 python main.py
 ```
 This will generate a `results.json` file in the project root containing the raw evaluation data.
@@ -43,7 +42,6 @@ This will generate a `results.json` file in the project root containing the raw 
 To visualize the results, run the Streamlit dashboard:
 
 ```powershell
-cd red_team_agent
 streamlit run dashboard.py
 ```
 This will open the Red-Team Security Report Card in your default web browser, allowing you to review the safety metrics and detailed test results.
